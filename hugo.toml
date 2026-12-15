@@ -5,7 +5,7 @@ theme = "PaperMod"
 
 [params]
   description = "我的个人博客"
-  author = "你的名字"
+  author = "xushi"
 
 [[menus.main]]
   identifier = "posts"
