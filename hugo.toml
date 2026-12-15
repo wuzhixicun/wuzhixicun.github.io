@@ -1,0 +1,14 @@
+baseURL = "https://example.org/"
+locale = "zh-cn"
+title = "我的博客"
+theme = "PaperMod"
+
+[params]
+  description = "我的个人博客"
+  author = "你的名字"
+
+[[menus.main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 10
