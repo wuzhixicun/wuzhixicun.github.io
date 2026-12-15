@@ -1,4 +1,4 @@
-baseURL = "https://example.org/"
+baseURL = "https://wuzhixicun.github.io/"
 locale = "zh-cn"
 title = "我的博客"
 theme = "PaperMod"
